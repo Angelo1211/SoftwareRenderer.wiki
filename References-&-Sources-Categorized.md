@@ -58,11 +58,35 @@ Also, although some sources discuss implementation details using a graphics libr
 * [On Vector Math Libraries - Nathan Reed](http://www.reedbeta.com/blog/on-vector-math-libraries/)
 * [C++ 3D Vector Implementation - Various](https://codereview.stackexchange.com/questions/62764/c-3d-vector-implementation)
 
-## 3.5 - SIMD & Autovectorization
-* []()
-* []()
-* []()
-* []()
+## 3.5 - Understanding SIMD & Autovectorization
+* [Performance Optimization, SIMD and Cache - 
+Sergiy Migdalskiy](https://www.youtube.com/watch?v=Nsf2_Au6KxU)
+* [Arrays, Part III: Vectorization - insideLoop](http://www.insideloop.io/blog/2014/10/14/arrays-part-iii-vectorization/)
+* [A Guide to Vectorization with Intel® C++ Compilers](https://d3f8ykwhia686p.cloudfront.net/1live/intel/CompilerAutovectorizationGuide.pdf)
+* [Thread: my SSE code is slower than normal. why?](https://www.opengl.org/discussion_boards/showthread.php/159586-my-SSE-code-is-slower-than-normal-why)
+* [A practical guide to SSE SIMD with C++ - Thomas Tonteri](http://sci.tuomastonteri.fi/programming/sse)
+* [SSE Arithmetic - Stefano Tommesani](http://www.tommesani.com/index.php/simd/46-sse-arithmetic.html)
+
+## 3.6 - Multithreading & OpenMP in C++
+* [A “Hands-on” Introduction to OpenMP - Tim Mattson & Larry Meadows](https://www.openmp.org/wp-content/uploads/omp-hands-on-SC08.pdf)
+* [Introduction to OpenMP - Tim Mattson (Intel)](https://www.youtube.com/watch?v=cMWGeJyrc9w&t=1s)
+* [Loop parallelism - Victor Eijkhout](http://pages.tacc.utexas.edu/~eijkhout/pcse/html/omp-loop.html)
+
+## 3.7 - Pros & Cons of Design Patterns
+* [Game Programming Patterns - Bob Nystrom](http://gameprogrammingpatterns.com/)
+* [Singleton Considered Stupid - Steve Yegge](https://sites.google.com/site/steveyegge2/singleton-considered-stupid)
+* [So Singletons are bad, then what? - Thread](https://softwareengineering.stackexchange.com/questions/40373/so-singletons-are-bad-then-what)
+
+## 3.8 - Getting better at Object-Oriented Design
+* [CppCon 2014:"Data-Oriented Design and C++" -  Mike Acton](https://youtu.be/rX0ItVEVjHc)
+* [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP) - Noel llopis](http://gamesfromwithin.com/data-oriented-design)
+* [Object-Oriented Programming: A Disaster Story - Brian Will](https://medium.com/@brianwill/object-oriented-programming-a-personal-disaster-1b044c2383ab)
+
+## 3.9 - How to make better software architecture choices 
+* [Should game objects render themselves, or should an object manager render them? - Thread](https://www.gamedev.net/forums/topic/645295-should-game-objects-render-themselves-or-should-an-object-manager-render-them/)
+* [Game Engine Layout - Thread](https://www.gamedev.net/forums/topic/645442-game-engine-layout/)
+* [Separating game data/logic from rendering - Thread](https://gamedev.stackexchange.com/questions/62980/separating-game-data-logic-from-rendering)
+* [How to Write Your Own C++ Game Engine - Jeff Preshing](http://preshing.com/20171218/how-to-write-your-own-cpp-game-engine/)
 
 
 
