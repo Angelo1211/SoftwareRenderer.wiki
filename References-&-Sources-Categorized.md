@@ -84,32 +84,37 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Physically Based Rendering - Cook–Torrance - CodingLabs](http://www.codinglabs.net/article_physically_based_rendering_cook_torrance.aspx)
 * [Everything has Fresnel - John Hable](http://filmicworlds.com/blog/everything-has-fresnel/)
 * [Background: Physics and Math of Shading - Naty Hoffman](http://blog.selfshadow.com/publications/s2013-shading-course/hoffman/s2013_pbs_physics_math_notes.pdf)
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Specular BRDF Reference - Brian Karis](http://graphicrants.blogspot.com/2013/08/specular-brdf-reference.html)
+* [Using Image Based Lighting (IBL) - Wave Engine Team](https://www.indiedb.com/features/using-image-based-lighting-ibl)
+* [Beyond Blinn - Gotanda](http://blog.selfshadow.com/publications/s2012-shading-course/gotanda/s2012_pbs_beyond_blinn_slides_v3.pdf)
+* [Microfacet Models for Refraction through Rough Surfaces - Bruce Walter et al](http://www.cs.cornell.edu/~srm/publications/EGSR07-btdf.pdf)
+* [Specular Showdown in the Wild West - Stephen Hill](http://blog.selfshadow.com/2011/07/22/specular-showdown/)
 
-
-
-
+### 1.12 - Testing Models & Textures Resources
+* [Rendering Resources - Benedikt Bitterli](https://benedikt-bitterli.me/resources/)
+* [3D Models - NASA](https://nasa3d.arc.nasa.gov/models)
+* [Morgan McGuire, Computer Graphics Archive, July 2017 (https://casual-effects.com/data)](http://casual-effects.com/data/)
+* [CC0 Textures - StruffelProductions](https://cc0textures.com/home)
+* [High-Resolution Light Probe Image Gallery - VGL](http://gl.ict.usc.edu/Data/HighResProbes/)
+* [Cerberus Gun Mesh & Textures by Andrew Maximov](http://artisaverb.info/Cerberus.html)
+* [Utah Teapot with closed lid Mesh by Nik Clark](https://en.wikipedia.org/wiki/Utah_teapot#/media/File:Utah_teapot_(solid).stl)
+* [Fire Hydrant & Chest by @emackey PBR test models](https://emackey.github.io/testing-pbr/)
+* [Louis XIV de France, Louvre, Paris by HoangHiepVu](https://sketchfab.com/models/a0cc0e7eee384c99838dff2857b8158c)
+* [Gold, Marble, Painted Metal by CC0Textures.com](https://cc0textures.com/home)
+* [Azulejos Texture by João Paulo](https://3dtextures.me/2018/07/09/azulejos-tiles-001/)
+* [Elephant, Dragon, Bunny Mesh models from Stanford 3D Scanning Repository](http://graphics.stanford.edu/data/3Dscanrep/)
 
 # 2.0 - Mathematics
 ### 2.1 - Linear Algebra & Vectors
 * [Essence of linear algebra - 3Blue1Brown's (Must subscribe if you haven't yet!)](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
-* [Explaining Homogeneous Coordinates & Projective Geometry - Tom Dalling](https://www.tomdalling.com/blog/modern-opengl/explaining-homogenous-coordinates-and-projective-geometry/)
 * [Geometry by Scratchapixel](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry)
-* [Transformations - LearnOpenGL](https://learnopengl.com/Getting-started/Transformations)
-* [Bubba's insightful answer about translation without homogeneous coordinates](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
+* [Staring Into The Matrix - Joshuea Barczak](http://www.joshbarczak.com/blog/?p=479)
+
+### 2.2 - Homogeneous coordinates
+* [Explaining Homogeneous Coordinates & Projective Geometry - Tom Dalling](https://www.tomdalling.com/blog/modern-opengl/explaining-homogenous-coordinates-and-projective-geometry/)
+* [Translation without homogeneous coordinates - Thread](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
+* [Programmer’s guide to homogeneous coordinates - Thread](https://hackernoon.com/programmers-guide-to-homogeneous-coordinates-73cbfd2bcc65)
+* [Homogeneous Coordinates - Song Ho Ahn](http://www.songho.ca/math/homogeneous/homogeneous.html)
 
 # 3.0 - Software Development
 ### 3.1 - Understanding CMake 
