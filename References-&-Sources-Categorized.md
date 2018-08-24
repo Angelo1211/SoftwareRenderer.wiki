@@ -46,7 +46,7 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Basic CMake usage by Martin Hořeňovský](https://codingnest.com/basic-cmake/)
 
 ## 3.2- SDL2 Single Pixel access
-* [Pixel Manipulation and Surface Flipping - LazyFoo] (http://lazyfoo.net/SDL_tutorials/lesson31/index.php)
+* [Pixel Manipulation and Surface Flipping - LazyFoo](http://lazyfoo.net/SDL_tutorials/lesson31/index.php)
 * [Texture Manipulation - LazyFoo ](http://lazyfoo.net/tutorials/SDL/40_texture_manipulation/index.php)
 * [SDL2 PIXEL DRAWING -GIGI](http://gigi.nullneuron.net/gigilabs/sdl2-pixel-drawing/)
 
