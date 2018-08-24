@@ -190,11 +190,3 @@ Sergiy Migdalskiy](https://www.youtube.com/watch?v=Nsf2_Au6KxU)
 * [Game Engine Layout - Thread](https://www.gamedev.net/forums/topic/645442-game-engine-layout/)
 * [Separating game data/logic from rendering - Thread](https://gamedev.stackexchange.com/questions/62980/separating-game-data-logic-from-rendering)
 * [How to Write Your Own C++ Game Engine - Jeff Preshing](http://preshing.com/20171218/how-to-write-your-own-cpp-game-engine/)
-
-
-
-
-
-
-
-3
