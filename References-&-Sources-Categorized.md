@@ -18,6 +18,17 @@ Also, although some sources discuss implementation details using a graphics libr
 * [EDAN35 - High Performance Computer Graphics](http://cs.lth.se/edan35/)
 * [Computer Graphics From Scratch by Gabriel Gambetta](http://www.gabrielgambetta.com/computer-graphics-from-scratch/introduction.html)
 
+##1.2- The Graphics Pipeline
+* [A trip through the Graphics Pipeline 2011 - Fabian Giesen](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
+* [OpenGL Rendering Pipeline -  Song Ho Ahn ](http://www.songho.ca/opengl/gl_pipeline.html)
+* [Life of a triangle - NVIDIA's logical pipeline](https://developer.nvidia.com/content/life-triangle-nvidias-logical-pipeline)
+* []()
+* []()
+* []()
+* []()
+* []()
+
+
 # 2.0- Mathematics
 ## 2.1- Linear Algebra & Vectors
 * [Essence of linear algebra by 3Blue1Brown's (Must subscribe if you haven't yet!)](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
