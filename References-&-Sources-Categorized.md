@@ -22,7 +22,7 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Bubba's insightful answer about translation without homogeneous coordinates](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
 
 ## CMake 
-* [How to Build a CMake-Based Project by Jeff Preshing]{http://preshing.com/20170511/how-to-build-a-cmake-based-project/}
+* [How to Build a CMake-Based Project by Jeff Preshing](http://preshing.com/20170511/how-to-build-a-cmake-based-project/)
 * [C++ Development using Visual Studio Code, CMake and LLDB by Iván Mejía](https://medium.com/audelabs/c-development-using-visual-studio-code-cmake-and-lldb-d0f13d38c563)
 * [Basic CMake usage by Martin Hořeňovský](https://codingnest.com/basic-cmake/)
 
