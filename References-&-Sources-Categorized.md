@@ -76,6 +76,28 @@ Also, although some sources discuss implementation details using a graphics libr
 * [BUMPMAPPING WITH GLSL - Fabien Sanglard](http://fabiensanglard.net/bumpMapping/)
 * [Textures - Kavita Bala](https://www.cs.cornell.edu/courses/cs4620/2015fa/lectures/22texturesWeb.pdf)
 
+### 1.11 - Understanding Physically Based Rendering
+* [SIGGRAPH University - Introduction to "Physically Based Shading in Theory and Practice" - Naty Hoffman](https://www.youtube.com/watch?v=j-A0mwsJRmk)
+* [Physically Based Shading - knarkowicz ](https://www.shadertoy.com/view/4sSfzK)
+* [Theory - LearnOpenGL](https://learnopengl.com/PBR/Theory)
+* [PHYSICALLY-BASED RENDERING, AND YOU CAN TOO! - Joe “EarthQuake” Wilson ](https://marmoset.co/posts/physically-based-rendering-and-you-can-too/)
+* [Physically Based Rendering - Cook–Torrance - CodingLabs](http://www.codinglabs.net/article_physically_based_rendering_cook_torrance.aspx)
+* [Everything has Fresnel - John Hable](http://filmicworlds.com/blog/everything-has-fresnel/)
+* [Background: Physics and Math of Shading - Naty Hoffman](http://blog.selfshadow.com/publications/s2013-shading-course/hoffman/s2013_pbs_physics_math_notes.pdf)
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 
 
 
