@@ -1,6 +1,8 @@
-These are most of the links I referenced during my project organized by topic. I saved them for two reasons, either because they helped during debugging or because they were great learning resources that helped me build good intuitions. I hope that by categorizing these and organizing them I might help others who are also building similar projects or just want to learn about how to debug or implement a specific topic in CG.
+Here are some of the sources that I found while developing my software Renderer. I hope that by categorizing these and organizing them I might help others who are also building similar projects or just want to learn about some specific beginner topics in CG.
 
-Also, although some sources discuss implementation details using a graphics library such as DirectX or OpenGL &mdash; like in any tutorial from LearnOpenGL or Modern OpenGL &mdash; they are included because they've done a fantastic job explaining concepts in such a way that they can be implemented independent of whatever library you're using. Hope this helps!
+Note that although some sources discuss implementation details using a graphics library such as DirectX or OpenGL &mdash; like in any tutorial from LearnOpenGL or Modern OpenGL &mdash; I believe they are still relevant even if you are not planning on using any libraries. They are included because they've done a fantastic job explaining concepts in such a way that they can be implemented independent of whatever library you're using. 
+
+Hope this helps!
 
 ***
 
@@ -149,17 +151,17 @@ Sergiy Migdalskiy](https://www.youtube.com/watch?v=Nsf2_Au6KxU)
 * [Introduction to OpenMP - Tim Mattson (Intel)](https://www.youtube.com/watch?v=cMWGeJyrc9w&t=1s)
 * [Loop parallelism - Victor Eijkhout](http://pages.tacc.utexas.edu/~eijkhout/pcse/html/omp-loop.html)
 
-### 3.7 - Pros & Cons of Design Patterns
+### 3.7 - Design Patterns
 * [Game Programming Patterns - Bob Nystrom](http://gameprogrammingpatterns.com/)
 * [Singleton Considered Stupid - Steve Yegge](https://sites.google.com/site/steveyegge2/singleton-considered-stupid)
 * [So Singletons are bad, then what? - Thread](https://softwareengineering.stackexchange.com/questions/40373/so-singletons-are-bad-then-what)
 
-### 3.8 - Getting better at Object-Oriented Design
+### 3.8 - Object-Oriented Design Alternatives
 * [CppCon 2014:"Data-Oriented Design and C++" -  Mike Acton](https://youtu.be/rX0ItVEVjHc)
 * [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP) - Noel llopis](http://gamesfromwithin.com/data-oriented-design)
 * [Object-Oriented Programming: A Disaster Story - Brian Will](https://medium.com/@brianwill/object-oriented-programming-a-personal-disaster-1b044c2383ab)
 
-### 3.9 - How to make better software architecture choices 
+### 3.9 - How to Architect Engines 
 * [Should game objects render themselves, or should an object manager render them? - Thread](https://www.gamedev.net/forums/topic/645295-should-game-objects-render-themselves-or-should-an-object-manager-render-them/)
 * [Game Engine Layout - Thread](https://www.gamedev.net/forums/topic/645442-game-engine-layout/)
 * [Separating game data/logic from rendering - Thread](https://gamedev.stackexchange.com/questions/62980/separating-game-data-logic-from-rendering)
