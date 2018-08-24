@@ -7,7 +7,7 @@ Also, although some sources discuss implementation details using a graphics libr
 
 
 ***
-# 1.0- Computer Graphics
+# 1.0- Computer Graphics & Rendering
 ## 1.1- CG Courses
 * [Learn OpenGL](https://learnopengl.com/Introduction)
 * [TinyRenderer](https://github.com/ssloy/tinyrenderer/wiki)
@@ -17,13 +17,15 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Stanford CS248: Interactive Computer Graphics](http://graphics.stanford.edu/courses/cs248-18-spring/)
 * [EDAN35 - High Performance Computer Graphics](http://cs.lth.se/edan35/)
 * [Computer Graphics From Scratch by Gabriel Gambetta](http://www.gabrielgambetta.com/computer-graphics-from-scratch/introduction.html)
+* [Rendering by CatLikeCoding](https://catlikecoding.com/unity/tutorials/rendering/)
 
-##1.2- The Graphics Pipeline
+##1.2- Graphics Pipeline Overviews
 * [A trip through the Graphics Pipeline 2011 - Fabian Giesen](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * [OpenGL Rendering Pipeline -  Song Ho Ahn ](http://www.songho.ca/opengl/gl_pipeline.html)
 * [Life of a triangle - NVIDIA's logical pipeline](https://developer.nvidia.com/content/life-triangle-nvidias-logical-pipeline)
-* []()
-* []()
+* [The lost art of 3D rendering without shaders by Matthijs Hollemans](http://machinethink.net/blog/3d-rendering-without-shaders/)
+
+##1.3- Rasterization
 * []()
 * []()
 * []()
@@ -38,10 +40,15 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Bubba's insightful answer about translation without homogeneous coordinates](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
 
 # 3.0- Software Development
-## 3.1- CMake 
+## 3.1- Understanding CMake 
 * [How to Build a CMake-Based Project by Jeff Preshing](http://preshing.com/20170511/how-to-build-a-cmake-based-project/)
 * [C++ Development using Visual Studio Code, CMake and LLDB by Iván Mejía](https://medium.com/audelabs/c-development-using-visual-studio-code-cmake-and-lldb-d0f13d38c563)
 * [Basic CMake usage by Martin Hořeňovský](https://codingnest.com/basic-cmake/)
+
+## 3.2- SDL2 Single Pixel access
+* [Pixel Manipulation and Surface Flipping - LazyFoo] (http://lazyfoo.net/SDL_tutorials/lesson31/index.php)
+* [Texture Manipulation - LazyFoo ](http://lazyfoo.net/tutorials/SDL/40_texture_manipulation/index.php)
+* [SDL2 PIXEL DRAWING -GIGI](http://gigi.nullneuron.net/gigilabs/sdl2-pixel-drawing/)
 
 
 
