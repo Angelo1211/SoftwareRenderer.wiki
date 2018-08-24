@@ -3,7 +3,7 @@ These are most of the links I referenced during my project organized by topic. I
 Also, although some sources discuss implementation details using a graphics library such as DirectX or OpenGL &mdash; like in any tutorial from LearnOpenGL or Modern OpenGL &mdash; they are included because they've done a fantastic job explaining concepts in such a way that they can be implemented independent of whatever library you're using. Hope this helps!
 
 ***
-
+# 1.0 Computer Graphics
 ## Computer Graphics In General 
 * [Learn OpenGL](https://learnopengl.com/Introduction)
 * [TinyRenderer](https://github.com/ssloy/tinyrenderer/wiki)
@@ -14,17 +14,24 @@ Also, although some sources discuss implementation details using a graphics libr
 * [EDAN35 - High Performance Computer Graphics](http://cs.lth.se/edan35/)
 * [Computer Graphics From Scratch by Gabriel Gambetta](http://www.gabrielgambetta.com/computer-graphics-from-scratch/introduction.html)
 
-## Linear Algebra & Homogeneous Coordinates
+# 2.0 Mathematics
+
+## 2.1 Linear Algebra & Vectors
 * [Essence of linear algebra by 3Blue1Brown's (Must subscribe if you haven't yet!)](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [Explaining Homogeneous Coordinates & Projective Geometry by Tom Dalling](https://www.tomdalling.com/blog/modern-opengl/explaining-homogenous-coordinates-and-projective-geometry/)
 * [Geometry by Scratchapixel](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry)
 * [Transformations by LearnOpenGL](https://learnopengl.com/Getting-started/Transformations)
 * [Bubba's insightful answer about translation without homogeneous coordinates](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
 
-## CMake 
+# 3.0 Software Development
+
+
+## 3.1 CMake 
 * [How to Build a CMake-Based Project by Jeff Preshing](http://preshing.com/20170511/how-to-build-a-cmake-based-project/)
 * [C++ Development using Visual Studio Code, CMake and LLDB by Iván Mejía](https://medium.com/audelabs/c-development-using-visual-studio-code-cmake-and-lldb-d0f13d38c563)
 * [Basic CMake usage by Martin Hořeňovský](https://codingnest.com/basic-cmake/)
+
+
 
 
 
