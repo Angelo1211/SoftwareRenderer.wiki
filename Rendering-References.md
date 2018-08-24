@@ -5,35 +5,33 @@ Note that although some sources discuss implementation details using a graphics 
 Feel free to message me with any corrections or dead links you find!
 
 ***
-   * [1.0 - Computer Graphics &amp; Rendering](#10---computer-graphics--rendering)
-         * [1.1 - CG Courses](#11---cg-courses)
-         * [1.2 - Graphics Pipeline Overviews](#12---graphics-pipeline-overviews)
-         * [1.3 - Rasterization](#13---rasterization)
-         * [1.4 - Matrix Transforms](#14---matrix-transforms)
-         * [1.5 - Reverse Z projection Matrix](#15---reverse-z-projection-matrix)
-         * [1.6 - Backface Culling](#16---backface-culling)
-         * [1.7 - View Frustrum Culling](#17---view-frustrum-culling)
-         * [1.8 - Shading &amp; Illumination Models](#18---shading--illumination-models)
-         * [1.9 - Perspective Correct Texture Mapping](#19---perspective-correct-texture-mapping)
-         * [1.10 - Tangent Space Normal Mapping](#110---tangent-space-normal-mapping)
-         * [1.11 - Understanding Physically Based Rendering](#111---understanding-physically-based-rendering)
-         * [1.12 - Testing Models &amp; Textures Resources](#112---testing-models--textures-resources)
-   * [2.0 - Mathematics](#20---mathematics)
-         * [2.1 - Linear Algebra &amp; Vectors](#21---linear-algebra--vectors)
-         * [2.2 - Homogeneous coordinates](#22---homogeneous-coordinates)
-   * [3.0 - Software Development](#30---software-development)
-         * [3.1 - Understanding CMake](#31---understanding-cmake)
-         * [3.2 - SDL2 Single Pixel access](#32---sdl2-single-pixel-access)
-         * [3.3 - Image Reading / Loading](#33---image-reading--loading)
-         * [3.4 - Writing a Vector Math Library](#34---writing-a-vector-math-library)
-         * [3.5 - Understanding SIMD &amp; Autovectorization](#35---understanding-simd--autovectorization)
-         * [3.6 - Multithreading &amp; OpenMP in C  ](#36---multithreading--openmp-in-c)
-         * [3.7 - Design Patterns](#37---design-patterns)
-         * [3.8 - Object-Oriented Design Alternatives](#38---object-oriented-design-alternatives)
-         * [3.9 - How to Architect Engines](#39---how-to-architect-engines)
-
-
-
+# Table of Contents
+* [1.0 - Computer Graphics &amp; Rendering](#10---computer-graphics--rendering)
+     * [1.1 - CG Courses](#11---cg-courses)
+     * [1.2 - Graphics Pipeline Overviews](#12---graphics-pipeline-overviews)
+     * [1.3 - Rasterization](#13---rasterization)
+     * [1.4 - Matrix Transforms](#14---matrix-transforms)
+     * [1.5 - Reverse Z projection Matrix](#15---reverse-z-projection-matrix)
+     * [1.6 - Backface Culling](#16---backface-culling)
+     * [1.7 - View Frustrum Culling](#17---view-frustrum-culling)
+     * [1.8 - Shading &amp; Illumination Models](#18---shading--illumination-models)
+     * [1.9 - Perspective Correct Texture Mapping](#19---perspective-correct-texture-mapping)
+     * [1.10 - Tangent Space Normal Mapping](#110---tangent-space-normal-mapping)
+     * [1.11 - Understanding Physically Based Rendering](#111---understanding-physically-based-rendering)
+     * [1.12 - Testing Models &amp; Textures Resources](#112---testing-models--textures-resources)
+* [2.0 - Mathematics](#20---mathematics)
+     * [2.1 - Linear Algebra &amp; Vectors](#21---linear-algebra--vectors)
+     * [2.2 - Homogeneous coordinates](#22---homogeneous-coordinates)
+* [3.0 - Software Development](#30---software-development)
+     * [3.1 - Understanding CMake](#31---understanding-cmake)
+     * [3.2 - SDL2 Single Pixel access](#32---sdl2-single-pixel-access)
+     * [3.3 - Image Reading / Loading](#33---image-reading--loading)
+     * [3.4 - Writing a Vector Math Library](#34---writing-a-vector-math-library)
+     * [3.5 - Understanding SIMD &amp; Autovectorization](#35---understanding-simd--autovectorization)
+     * [3.6 - Multithreading &amp; OpenMP in C  ](#36---multithreading--openmp-in-c)
+     * [3.7 - Design Patterns](#37---design-patterns)
+     * [3.8 - Object-Oriented Design Alternatives](#38---object-oriented-design-alternatives)
+     * [3.9 - How to Architect Engines](#39---how-to-architect-engines)
 ***
 # 1.0 - Computer Graphics & Rendering
 ### 1.1 - CG Courses
@@ -199,3 +197,4 @@ Sergiy Migdalskiy](https://www.youtube.com/watch?v=Nsf2_Au6KxU)
 
 
 
+3
