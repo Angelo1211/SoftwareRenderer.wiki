@@ -1,4 +1,27 @@
-These are most of the links I referenced during my project organized by their relevant topic. I saved them for two reasons, either because they helped during debugging or because they were great learning resources that gave me a better intuition about the topic. I hope that by categorizing these and organizing them I might help others who are also building similar projects or just want to learn about how to debug or implement a specific topic in CG. 
+These are most of the links I referenced during my project organized by their relevant topic. I saved them for two reasons, either because they helped during debugging or because they were great learning resources that gave me a better intuition about the topic. I hope that by categorizing these and organizing them I might help others who are also building similar projects or just want to learn about how to debug or implement a specific topic in CG.
+
+Also, although some sources discuss implementation details using a graphics library such as DirectX or OpenGL &mdash; like in any tutorial from LearnOpenGL or Modern OpenGL &mdash; they are included because they've done a fantastic job explaining concepts in such a way that they can be implemented independent of whatever library you're using. Hope this helps!
+
+***
+
+## Computer Graphics In General 
+* [Learn OpenGL](https://learnopengl.com/Introduction)
+* [TinyRenderer](https://github.com/ssloy/tinyrenderer/wiki)
+* [3D software Engine from Scratch David Rousset](https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/)
+* [Modern OpenGL Tutorials](http://ogldev.atspace.co.uk/index.html)
+* [CSC 471:Introduction to computer graphics](https://iondune.github.io/csc471/index.html)
+* [Stanford CS248: Interactive Computer Graphics](http://graphics.stanford.edu/courses/cs248-18-spring/)
+* [EDAN35 - High Performance Computer Graphics](http://cs.lth.se/edan35/)
+* [Computer Graphics From Scratch by Gabriel Gambetta](http://www.gabrielgambetta.com/computer-graphics-from-scratch/introduction.html)
+
+## Linear Algebra & Homogeneous Coordinates
+* [Essence of linear algebra by 3Blue1Brown's (Must subscribe if you haven't yet!)](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+* [Explaining Homogeneous Coordinates & Projective Geometry by Tom Dalling](https://www.tomdalling.com/blog/modern-opengl/explaining-homogenous-coordinates-and-projective-geometry/)
+* [Geometry by Scratchapixel](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry)
+* [Transformations by LearnOpenGL](https://learnopengl.com/Getting-started/Transformations)
+* [Bubba's insightful answer about translation without homogeneous coordinates](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
+
+
 
 
 
