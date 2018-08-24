@@ -8,7 +8,7 @@ Also, although some sources discuss implementation details using a graphics libr
 
 ***
 # 1.0 - Computer Graphics & Rendering
-## 1.1 - CG Courses
+### 1.1 - CG Courses
 * [Learn OpenGL](https://learnopengl.com/Introduction)
 * [TinyRenderer](https://github.com/ssloy/tinyrenderer/wiki)
 * [3D software Engine from Scratch David Rousset](https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/)
@@ -19,20 +19,70 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Computer Graphics From Scratch - Gabriel Gambetta](http://www.gabrielgambetta.com/computer-graphics-from-scratch/introduction.html)
 * [Rendering - CatLikeCoding](https://catlikecoding.com/unity/tutorials/rendering/)
 
-## 1.2 - Graphics Pipeline Overviews
+### 1.2 - Graphics Pipeline Overviews
 * [A trip through the Graphics Pipeline 2011 - Fabian Giesen](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * [OpenGL Rendering Pipeline -  Song Ho Ahn ](http://www.songho.ca/opengl/gl_pipeline.html)
 * [Life of a triangle - NVIDIA's logical pipeline](https://developer.nvidia.com/content/life-triangle-nvidias-logical-pipeline)
 * [The lost art of 3D rendering without shaders by Matthijs Hollemans](http://machinethink.net/blog/3d-rendering-without-shaders/)
+* [A Crash Course on Programmable Graphics Hardware - Li-Yi Wei](http://graphics.stanford.edu/~liyiwei/courses/GPU/paper/paper.pdf)
 
-## 1.3 - Rasterization
-* []()
-* []()
-* []()
+### 1.3 - Rasterization
+* [Triangle rasterization in practice - Fabian Giesen](https://fgiesen.wordpress.com/2013/02/08/triangle-rasterization-in-practice/)
+* [Rasterization Rules - Microsoft](https://docs.microsoft.com/en-us/windows/desktop/direct3d11/d3d10-graphics-programming-guide-rasterizer-stage-rules)
+* [The Bresenham Line Algorithm- Tom Carter](https://csustan.csustan.edu/~tom/Lecture-Notes/Graphics/Bresenham-Line/Bresenham-Line.pdf)
+* [A Parallel Algorithm for Polygon Rasterization - Juan Pineda](https://www.cs.drexel.edu/~david/Classes/Papers/comp175-06-pineda.pdf)
+* [Rasterization - Michael Doggett](http://fileadmin.cs.lth.se/cs/Education/EDAN35/lectures/L2-rasterization.pdf)
+
+### 1.4 - Matrix Transforms
+* [The camera Transform - UC Davis](https://youtu.be/mpTl003EXCY)
+* [Frames of Reference and Projection - CGLearn](https://cglearn.codelight.eu/pub/computer-graphics/frames-of-reference-and-projection)
+* [Projection Transform - Microsoft](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/projection-transform)
+* [Viewing II: the mathematics of perspective - Marc Levoy ](https://graphics.stanford.edu/courses/cs248-05/persp/persp2.html#Clipping%20before%20versus%20after%20homogenization)
+* [Understanding the View Matrix - Jeremiah Van Oosten](https://www.3dgep.com/understanding-the-view-matrix/)
+* [The transformation pipeline – a “Spatial Odyssey” - Ana Mihut](http://in2gpu.com/2015/05/13/the-model-matrix/)
+* [OpenGL Projection Matrix - Song Ho Ahn](http://www.songho.ca/opengl/gl_projectionmatrix.html)
+* [OpenGL Transformation - Song Ho Ahn](http://www.songho.ca/opengl/gl_transform.html)
+
+### 1.5 - Reverse Z projection Matrix
+* [Depth Precision Visualized - Nathan Reed](https://developer.nvidia.com/content/depth-precision-visualized)
+* [Creating Vast Game Worlds - Emil Persson](http://www.humus.name/Articles/Persson_CreatingVastGameWorlds.pdf)
+* [How many floating-point numbers are in the interval [0,1]? - Daniel Lemire](https://lemire.me/blog/2017/02/28/how-many-floating-point-numbers-are-in-the-interval-01/)
+* [Projection Matrix Tricks - Eric Lengyel](http://www.terathon.com/gdc07_lengyel.pdf)
+
+### 1.6 - Backface Culling
+* [Backface culling - Ken Power](http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html)
+* [A fast real-time back-face culling approach - Vadim Manvelyan](https://pdfs.semanticscholar.org/cfdd/5c1f3c3b253b8f9b7a19a3af7c044d76c240.pdf)
+* [A Compact Method for Backface Culling - Osnat Levi](https://www.gamasutra.com/view/feature/131773/a_compact_method_for_backface_.php?print=1)
+
+### 1.7 - View Frustrum Culling
+* [Fixing frustum culling - Íñigo Quílez](http://www.iquilezles.org/www/articles/frustumcorrect/frustumcorrect.htm)
+* [View frustum culling - Fabian Giesen](https://fgiesen.wordpress.com/2010/10/17/view-frustum-culling/)
+* [View Frustum Culling Tutorial - Lighthouse3D](http://cgvr.informatik.uni-bremen.de/teaching/cg_literatur/lighthouse3d_view_frustum_culling/index.html)
+* [An Exact Algorithm for Finding Minimum Oriented Bounding Boxes - Jukka Jylanki](http://clb.demon.fi/minobb/minobb_jylanki_2015_06_01.pdf)
+
+### 1.8 - Shading & Illumination Models
+* [Illumination Models and Shading - cs155](http://www.cs.brandeis.edu/~cs155/Lecture_16.pdf)
+* [Lec 2: Shading Models - Kavita Bala](http://www.cs.cornell.edu/courses/cs5625/2013sp/lectures/Lec2ShadingModelsWeb.pdf)
+
+### 1.9 - Perspective Correct Texture Mapping
+* [Perspective Texturemapping - Mikael Kalms](http://www.lysator.liu.se/~mikaelk/doc/perspectivetexture/)
+* [Perspective Texture Mapping - Chris Hecker](http://chrishecker.com/Miscellaneous_Technical_Articles)
+* [The barycentric conspiracy - Fabian Giesen](https://fgiesen.wordpress.com/2013/02/06/the-barycentric-conspirac/)
+* [Perspective correct barycentric coordinates - Thread](https://www.gamedev.net/forums/topic/593669-perspective-correct-barycentric-coordinates/)
+* [What's the most efficient way to find barycentric coordinates? - Thread](https://gamedev.stackexchange.com/questions/23743/whats-the-most-efficient-way-to-find-barycentric-coordinates)
+
+### 1.10 - Tangent Space Normal Mapping
+* [Normal Transformation - Jason L. McKesson](https://paroj.github.io/gltut/Illumination/Tut09%20Normal%20Transformation.html)
+* [BUMPMAPPING WITH GLSL - Fabien Sanglard](http://fabiensanglard.net/bumpMapping/)
+* [Textures - Kavita Bala](https://www.cs.cornell.edu/courses/cs4620/2015fa/lectures/22texturesWeb.pdf)
+
+
+
+
 
 
 # 2.0 - Mathematics
-## 2.1 - Linear Algebra & Vectors
+### 2.1 - Linear Algebra & Vectors
 * [Essence of linear algebra - 3Blue1Brown's (Must subscribe if you haven't yet!)](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 * [Explaining Homogeneous Coordinates & Projective Geometry - Tom Dalling](https://www.tomdalling.com/blog/modern-opengl/explaining-homogenous-coordinates-and-projective-geometry/)
 * [Geometry by Scratchapixel](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/geometry)
@@ -40,25 +90,25 @@ Also, although some sources discuss implementation details using a graphics libr
 * [Bubba's insightful answer about translation without homogeneous coordinates](https://math.stackexchange.com/questions/533169/translation-matrix-without-homogeneous-coordinates)
 
 # 3.0 - Software Development
-## 3.1 - Understanding CMake 
+### 3.1 - Understanding CMake 
 * [How to Build a CMake-Based Project - Jeff Preshing](http://preshing.com/20170511/how-to-build-a-cmake-based-project/)
 * [C++ Development using Visual Studio Code, CMake and LLDB - Iván Mejía](https://medium.com/audelabs/c-development-using-visual-studio-code-cmake-and-lldb-d0f13d38c563)
 * [Basic CMake usage - Martin Hořeňovský](https://codingnest.com/basic-cmake/)
 
-## 3.2 - SDL2 Single Pixel access
+### 3.2 - SDL2 Single Pixel access
 * [Pixel Manipulation and Surface Flipping - LazyFoo](http://lazyfoo.net/SDL_tutorials/lesson31/index.php)
 * [Texture Manipulation - LazyFoo ](http://lazyfoo.net/tutorials/SDL/40_texture_manipulation/index.php)
 * [SDL2 PIXEL DRAWING -GIGI](http://gigi.nullneuron.net/gigilabs/sdl2-pixel-drawing/)
 
-## 3.3 - Image Reading / Loading
+### 3.3 - Image Reading / Loading
 * [PNG Basics - Greg Roelofs](http://www.libpng.org/pub/png/book/chapter08.html)
 * [STB single-file public domain C++ header libraries - nothings ](https://github.com/nothings/stb)
 
-## 3.4 - Writing a Vector Math Library
+### 3.4 - Writing a Vector Math Library
 * [On Vector Math Libraries - Nathan Reed](http://www.reedbeta.com/blog/on-vector-math-libraries/)
 * [C++ 3D Vector Implementation - Various](https://codereview.stackexchange.com/questions/62764/c-3d-vector-implementation)
 
-## 3.5 - Understanding SIMD & Autovectorization
+### 3.5 - Understanding SIMD & Autovectorization
 * [Performance Optimization, SIMD and Cache - 
 Sergiy Migdalskiy](https://www.youtube.com/watch?v=Nsf2_Au6KxU)
 * [Arrays, Part III: Vectorization - insideLoop](http://www.insideloop.io/blog/2014/10/14/arrays-part-iii-vectorization/)
@@ -67,22 +117,22 @@ Sergiy Migdalskiy](https://www.youtube.com/watch?v=Nsf2_Au6KxU)
 * [A practical guide to SSE SIMD with C++ - Thomas Tonteri](http://sci.tuomastonteri.fi/programming/sse)
 * [SSE Arithmetic - Stefano Tommesani](http://www.tommesani.com/index.php/simd/46-sse-arithmetic.html)
 
-## 3.6 - Multithreading & OpenMP in C++
+### 3.6 - Multithreading & OpenMP in C++
 * [A “Hands-on” Introduction to OpenMP - Tim Mattson & Larry Meadows](https://www.openmp.org/wp-content/uploads/omp-hands-on-SC08.pdf)
 * [Introduction to OpenMP - Tim Mattson (Intel)](https://www.youtube.com/watch?v=cMWGeJyrc9w&t=1s)
 * [Loop parallelism - Victor Eijkhout](http://pages.tacc.utexas.edu/~eijkhout/pcse/html/omp-loop.html)
 
-## 3.7 - Pros & Cons of Design Patterns
+### 3.7 - Pros & Cons of Design Patterns
 * [Game Programming Patterns - Bob Nystrom](http://gameprogrammingpatterns.com/)
 * [Singleton Considered Stupid - Steve Yegge](https://sites.google.com/site/steveyegge2/singleton-considered-stupid)
 * [So Singletons are bad, then what? - Thread](https://softwareengineering.stackexchange.com/questions/40373/so-singletons-are-bad-then-what)
 
-## 3.8 - Getting better at Object-Oriented Design
+### 3.8 - Getting better at Object-Oriented Design
 * [CppCon 2014:"Data-Oriented Design and C++" -  Mike Acton](https://youtu.be/rX0ItVEVjHc)
 * [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP) - Noel llopis](http://gamesfromwithin.com/data-oriented-design)
 * [Object-Oriented Programming: A Disaster Story - Brian Will](https://medium.com/@brianwill/object-oriented-programming-a-personal-disaster-1b044c2383ab)
 
-## 3.9 - How to make better software architecture choices 
+### 3.9 - How to make better software architecture choices 
 * [Should game objects render themselves, or should an object manager render them? - Thread](https://www.gamedev.net/forums/topic/645295-should-game-objects-render-themselves-or-should-an-object-manager-render-them/)
 * [Game Engine Layout - Thread](https://www.gamedev.net/forums/topic/645442-game-engine-layout/)
 * [Separating game data/logic from rendering - Thread](https://gamedev.stackexchange.com/questions/62980/separating-game-data-logic-from-rendering)
